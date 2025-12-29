@@ -8,15 +8,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tensenrey/frontend-react-dev.git"
+    "url": "git+https://github.com/Kiyotaka21/Task.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/tensenrey/frontend-react-dev/issues"
-  },
-  "homepage": "https://github.com/tensenrey/frontend-react-dev#readme",
   "description": "",
   "devDependencies": {
     "@types/node": "^25.0.2",
